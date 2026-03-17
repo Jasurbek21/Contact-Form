@@ -1,0 +1,81 @@
+/* Umumiy sahifa stili */
+body {
+    background-color: #f4f7f6; /* Ko'zga yoqimli och kulrang fon */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card (Jadval atrofi) dizayni */
+.card {
+    border: none;
+    border-radius: 15px; /* Burchaklarni yumshatish */
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Jadval sarlavhasi (Header) */
+.card-header {
+    padding: 1.2rem 1.5rem;
+    font-weight: bold;
+    border-bottom: none;
+}
+
+/* Jadvalning o'zi */
+.table {
+    margin-bottom: 0;
+}
+
+/* Jadval tepa qismi (th) stili */
+.table thead th {
+    background-color: #f8f9fa;
+    color: #495057;
+    text-transform: uppercase; /* Hammasi katta harfda */
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 1rem 1.5rem;
+    border-top: none;
+}
+
+/* Jadval qatorlari (td) stili */
+.table tbody td {
+    padding: 1rem 1.5rem;
+    vertical-align: middle; /* Matnni vertikal o'rtaga tekislaydi */
+    color: #333;
+    border-color: #f1f1f1;
+}
+
+/* Qator ustiga sichqoncha kelganda */
+.table-hover tbody tr:hover {
+    background-color: #f9fbff;
+    cursor: pointer;
+}
+
+/* Badge (Holatlar) uchun maxsus stil */
+.badge {
+    padding: 0.6em 1em;
+    border-radius: 8px;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+/* Amallar tugmalari (Edit/Delete) */
+.btn-sm {
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 0.8rem;
+}
+
+/* ID raqamlari uchun uslub */
+.text-muted-custom {
+    color: #adb5bd;
+    font-family: monospace;
+}
+
+/* Responsive moslashuv (Mobil uchun) */
+@media (max-width: 768px) {
+    .card-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
