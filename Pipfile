@@ -8,6 +8,7 @@ django = "*"
 django-phonenumber-field = {extras = ["phonenumbers"], version = "*"}
 django-crispy-forms = "*"
 crispy-bootstrap5 = "*"
+python-dotenv = "*"
 
 [dev-packages]
 
